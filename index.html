@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="card">
+  <h1>Create Account</h1>
+  <p class="sub">Fill in your details to register.</p>
+  <form id="regForm" novalidate>
+    <label>Full Name
+      <input id="name" type="text" placeholder="e.g. Thiruppathi Selvam" autocomplete="name">
+    </label><p class="error" id="eName"></p>
+
+    <label>Email Address
+      <input id="email" type="email" placeholder="you@example.com" autocomplete="email">
+    </label><p class="error" id="eEmail"></p>
+
+    <label>Password
+      <input id="password" type="password" placeholder="Minimum 6 characters" autocomplete="new-password">
+    </label><p class="error" id="ePassword"></p>
+
+    <label>Confirm Password
+      <input id="confirm" type="password" placeholder="Re-enter your password" autocomplete="new-password">
+    </label><p class="error" id="eConfirm"></p>
+
+    <button type="submit">Register</button>
+    <p id="success" class="success"></p>
+  </form>
+  <p class="foot">Already have an account? <a href="#">Login</a></p>
+</main>
+<script src="script.js"></script>
+</body></html>
